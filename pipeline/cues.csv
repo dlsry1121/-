@@ -1,0 +1,72 @@
+cue,video_id,start_s,end_s,status
+1,RP0o_5-EGIg,0,7,✅
+2,g-rc4m_TBaw,47,58,✅
+3,65LgGKUECrw,41,52,✅
+4,nLQ1jGgJxJM,36,50,🎙
+5,,,,❌
+6,mbOMj6FI1RI,15,44,✅
+7,VpkACyw3CBk,0,12,⚠ (구간 미확정)
+8,gXprcDO3vMA,1236,1250,🎙
+9,,,,❌
+10,,,,❌
+11,,,,❌
+12,gXprcDO3vMA,3085,3100,🎙
+13,,,,❌
+14,,,,❌
+15,CdAQQFvydNI,8,30,✅
+16,,,,❌
+17,,,,❌
+18,6MZhPLh1b2U,102,116,✅
+19,6MZhPLh1b2U,167,185,✅
+20,6MZhPLh1b2U,188,246,⚠ 비 오는 화면인지 확인
+21,6MZhPLh1b2U,10,30,✅
+22,UyEBK1If7SY,0,18,⚠ 화면 구성 확인 (짧음)
+23,,,,❌
+24,,,,❌
+25,,,,❌
+26,n4ryCxgduLw,0,67,✅
+27,mAOCKAJKs0I,41,63,✅
+28,o_jokjirfGs,14,44,✅
+29,mAOCKAJKs0I,172,204,✅
+30,pCppNABs2Ck,0,12,⚠ 해당 장면 있는지 확인 (구간 미확정)
+31,nLQ1jGgJxJM,36,50,🎙 (#4와 겹치면 콜드 오픈은 내레이션만)
+32,,,,❌
+33,fdSvekgrfXM,494,520,✅
+34,,,,❌
+35,mbOMj6FI1RI,15,44,✅
+36,W8tBsQXUk0I,1185,1200,✅
+37,,,,❌
+38,65LgGKUECrw,119,130,✅
+39,RP0o_5-EGIg,36,48,✅
+40,65LgGKUECrw,16,52,✅
+41,65LgGKUECrw,60,113,✅
+42,5DT7dk67B1Q,79,113,✅
+43,g-rc4m_TBaw,0,58,✅
+44,p325MCgxEvI,3,70,✅
+45,jPVqa35n4e8,909,926,✅
+46,FEPTHEm8WPc,0,13,✅
+47,jPVqa35n4e8,1027,1045,⚠ 해설 원문 다시 듣고 확인
+48,jPVqa35n4e8,1053,1085,✅
+49,RP0o_5-EGIg,364,396,✅
+50,nLQ1jGgJxJM,50,65,✅
+51,nLQ1jGgJxJM,67,74,✅
+52,,,,❌
+53,,,,❌
+54,pZ1gcAfQ3jk,0,12,⚠ 구간 선택 (구간 미확정)
+55,,,,❌
+56,,,,❌
+57,,,,❌
+58,dJohFpHI588,0,12,⚠ 구간 선택 (구간 미확정)
+59,zCyOeRXw614,266,287,✅
+60,zCyOeRXw614,731,775,✅
+61,,,,❌
+62,edbUdxLVd2g,31,55,✅
+63,XGL5u-j7TAo,5,57,✅
+64,fHr7id5lK5Q,44,118,✅
+65,edbUdxLVd2g,221,265,✅
+66,hks4F-x0qkg,874,912,✅
+67,,,,❌
+68,4RBx6lrcIAE,24,37,✅
+69,4RBx6lrcIAE,37,50,✅
+70,,,,✅
+71,jPVqa35n4e8,1053,1065,✅ (구간 미확정)
